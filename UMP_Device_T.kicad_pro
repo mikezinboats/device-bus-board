@@ -527,7 +527,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "device-bus-board-gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "UMP_Device_T.step",
